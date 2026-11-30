@@ -51,7 +51,7 @@
     "@swc/core": "^1.16.22",
     "@vueless/storybook-dark-mode": "^10.0.8",
     "jsdom": "^31.0.1",
-    "storybook": "^10.6.8",
+    "storybook": "^10.6.9",
     "tsup": "^9.0.0",
     "typescript": "^6.0.3",
     "vitest": "^5.1.1"
