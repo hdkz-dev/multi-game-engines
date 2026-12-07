@@ -32,14 +32,14 @@
     "@multi-game-engines/ui-chess-elements": "workspace:*"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^6.0.11",
+    "@vitejs/plugin-vue": "^6.1.1",
     "@vue/test-utils": "^2.6.0",
     "happy-dom": "^21.0.4",
     "typescript": "^6.0.3",
-    "vite": "^8.3.8",
+    "vite": "^8.4.1",
     "vite-plugin-dts": "^5.1.2",
     "vitest": "^5.1.1",
-    "vue": "^3.5.46",
+    "vue": "^3.5.47",
     "vue-tsc": "^3.3.14"
   },
   "author": "hdkz-dev",
