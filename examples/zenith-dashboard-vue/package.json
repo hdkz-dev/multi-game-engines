@@ -17,7 +17,7 @@
     "pretest:e2e": "pnpm copy-mocks"
   },
   "dependencies": {
-    "@lucide/vue": "^1.77.0",
+    "@lucide/vue": "^1.88.0",
     "@multi-game-engines/adapter-edax": "workspace:*",
     "@multi-game-engines/adapter-gnubg": "workspace:*",
     "@multi-game-engines/adapter-gtp": "workspace:*",
@@ -39,24 +39,24 @@
     "@multi-game-engines/ui-shogi-vue": "workspace:*",
     "@multi-game-engines/ui-vue": "workspace:*",
     "@multi-game-engines/ui-vue-monitor": "workspace:*",
-    "vue": "^3.5.46"
+    "vue": "^3.5.47"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "@tailwindcss/vite": "^4.3.5",
-    "eslint": "^10.15.0",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-prettier": "^5.5.7",
-    "eslint-plugin-vue": "^10.12.1",
+    "eslint-plugin-vue": "^10.13.0",
     "nuxt": "^4.6.4",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.73.0",
-    "vite": "^8.3.8",
-    "vue-eslint-parser": "^10.4.2",
-    "vue-tsc": "^3.3.14"
+    "typescript-eslint": "^8.74.0",
+    "vite": "^8.4.1",
+    "vue-eslint-parser": "^10.5.1",
+    "vue-tsc": "^3.4.0"
   },
   "engines": {
     "node": ">=24.0.0"
